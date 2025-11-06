@@ -3,292 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primera página web completa en HTML</title>
+    <title>Mi primer repositorio local</title>
     <style>
-        body {
-            background-color: alicepink;
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            color: #555;
-            text-align: justify;
-        }
-        #logo {
-            float: left;
-            margin-right: 20px;
-        }
-        #banner {
-            display: block;
-            margin: 0 auto;
-            margin-top: 10px;
-            margin-bottom: 10px;
-        }
-        header h1 {
-            background-color: #E71D73;
-            color: #333;
-            padding: 20px;
-            text-align: center;
-            border-radius: 8px;
-            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
-        }
-        h2 {
-            background-color: #ea86b1;
-            color: #444;
-            text-align: center;
-            padding: 10px;
-            border-radius: 6px;
-        }
-        nav {
-            background-color: #E71D73;
-            padding: 10px;
-            margin: 20px 0;
-            text-align: center;
-            border-radius: 8px;
-        }
-        nav a {
-            margin: 0 15px;
-            text-decoration: none;
-            color: white;
-            font-weight: bold;
-        }
-        nav a:hover {
-            text-decoration: underline;
-        }
-        a {
-            color: #E71D73;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
-        #informacion {
-            text-align: justify;
-        }
-        h3 {
-            color: #E71D73;
-            text-align: center;
-        } 
-        h4 {
-            color: #0d0d0d;
-            margin-top: 20px;
-            margin-bottom: 10px;
-            background-color: #fde0ec;
-            padding: 8px;
-            border-radius: 6px;
-        }       
-        #agenda {
-            width: 80%;
-            border-collapse: collapse;
-            background-color: lightpink;
-            margin: 0 auto;
-            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
-            table-layout: fixed;
-        }
-        table th, table td {
-            word-wrap: break-word;
-        }
-        #galeria {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        img {
-            margin: 10px;
-            border-radius: 8px;
-            box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
-            float: center;
-        }
-        img:hover {
-            transform: scale(1.05);
-            transition: transform 0.3s;
-        }
-        .gallery {
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
-            max-width: 900px;            
-            justify-content: center;
-        }
-        .center {
-            text-align: center;
-        }
-        .item {
-            font-weight: bold;
-            color: #E71D73;
-            margin-top: 10px;
-            margin-bottom: 10px;
-        }
-        th, td {
-            padding: 8px 12px;
-            text-align: left;
-            border: 2px solid lightslategray;
-        }
-        th {
-            background-color: #E71D73;
-            font-size: 16px;
-        }
-        td {
-            background-color: #fde0ec;
-            font-size: 14px;
-        }
-        footer {
-            background-color: #ea86b1;
-            padding: 70px;
-
-            text-align: center;
-            margin-top: 20px;
-            font-size: 16px;
-            color: #666;
-        }
-        .foot {
-            color: #333;
-            margin-bottom: 10px;
-            font-size: 18px;
-            font-weight: bold;
-            background-color: #ea86b1;
-        }
+        
     </style>
 </head>
 <body>
     <header>
-        <a href="https://www.cesde.edu.co/"><img id="logo" src="img/logocesde.png" alt="logo Cesde" width="100"></a>
-        <h1>Semana de Lectura Creativa</h1>
-        <img id="banner" src="img/banner.png" alt="banner Semana de la Lectura Creativa" width="1400">
-        <h2>Tu Aventura de Conocimiento te Espera</h2>
-        <p class="center"><strong>Una semana de encuentros, talleres y sorpresas para explorar el poder transformador y mágico de la lectura</strong></p>
+        <h1>Logo de la empresa</h1>
     </header>
     <hr>
     <nav>
-        <a href="#informacion">Información General</a>
-        <a href="#galeria">Galería de imágenes del Evento</a>
-        <a href="#agenda">Agenda de Actividades</a>
+        <a href="#abajo">Información Central</a>
     </nav>
     <hr>
     <main>
 <section>
-    <h3 id="informacion">Información General 📖</h3>
-    <p>
-        La Semana de Lectura Creativa es un evento dedicado a fomentar el amor por la lectura y la creatividad entre estudiantes. Durante esta semana, se llevarán a cabo diversas actividades diseñadas para inspirar a los participantes a explorar nuevos géneros literarios, desarrollar habilidades de escritura y compartir sus propias historias.</p>
-<h4>🏃 ¿Por Qué Asistir?</h4>
-<p>La lectura es la base del pensamiento crítico y la innovación, pilares de nuestra comunidad universitaria. La Semana de la Lectura es más que una serie de eventos; es un espacio diseñado para que redescubras tu pasión por los libros y adquieras herramientas que potenciarán tu desarrollo académico y profesional. Únete a nosotros para celebrar el poder del conocimiento.</p>
-<h4>🏅 Lo que Obtendrás al Participar</h4>
-<p>Al registrarte y participar en la Semana de la Lectura, tú:</p>
-<ul>
-    <li>🎤 Conectarás con la inspiración: Tendrás la oportunidad única de conocer, dialogar y aprender directamente de autores y expertos reconocidos, obteniendo perspectivas valiosas sobre la literatura y la investigación.</li>
-    <li>✍ Desarrollarás habilidades prácticas: Participarás en talleres prácticos de escritura creativa y storytelling que te ayudarán a mejorar tu comunicación, presentación de trabajos y capacidad de narración.</li>
-    <li>🤝 Ampliarás tu red de contactos: Es la ocasión perfecta para interactuar con otros estudiantes, docentes y profesionales que comparten tu amor por los libros, abriendo puertas a futuras colaboraciones.</li>
-    <li>🔍 Dominarás los recursos de la biblioteca: Descubrirás y aprenderás a usar eficientemente los últimos recursos y servicios digitales y físicos de la biblioteca, maximizando tu potencial de estudio e investigación.</li>
-    <li>🎁 Podrás ganar premios increíbles: Solo por participar, entrarás automáticamente en el sorteo de 1 iPad Pro, 3 tarjetas de regalo de Amazon de 200 USD y un ejemplar de cualquiera de los siguientes 5 títulos: 1. Vera, una historia de amor, 2. El Clan, 3. Recupera tu mente, reconquista tu vida, 4. Los Tres Mundos, 5. La Asistenta
-.</li>
-</ul>        
-<br>
-<h4>📝 Pasos para la Inscripción a la Semana de la Lectura</h4>
-<p>Inscribirte en la Semana de la Lectura es fácil y rápido. Sigue estos sencillos pasos para asegurar tu lugar en este evento imperdible:</p>
-<ol>
-    <li>Haz clic en el botón de registro: Localiza y selecciona el botón principal "¡Regístrate Gratis Aquí!" ubicado en la parte inferior de esta página.</li>
-    <li>Completa el Formulario: Llena los campos obligatorios del formulario de registro, incluyendo tu Nombre completo y tu Correo electrónico institucional.</li>
-    <li>Selecciona las charlas o talleres específicos a los que deseas asistir para asegurar tu cupo.</li>
-    <li>Acepta los Términos: Lee y marca la casilla de aceptación de la política de privacidad y el uso de datos para comunicaciones sobre el evento.</li>
-    <li>Confirma tu Inscripción: Presiona el botón final de envío del formulario, que dice "Finalizar Registro".</li>
-    <li>Revisa tu Correo Electrónico: Inmediatamente recibirás un correo de confirmación. Este contendrá el resumen de tu registro y, el enlace de acceso con el código QR de entrada.</li>
-</ol>
-<p class="item">¡Listo! Con estos pasos, tu inscripción a la Semana de la Lectura estará completa.</p>
-<p>¡No pierdas la oportunidad de ser parte de esta experiencia única! Inscríbete hoy mismo y prepárate para una semana llena de aprendizaje, inspiración y diversión literaria.</p>
-    <a href="#logo">Inicio</a>
-<br>
-<hr>
 </section>
 <section>
-    <h3>Galería de imágenes del Evento 📽️</h3>
-    <br>
-    <h4 id="galeria">🎞️ Imágenes de eventos anteriores</h4>
-    <div class="gallery">
-        <img src="img/img1.jpg" alt="escritura creativa" width="400">
-        <img src="img/img2.webp" alt="autores locales" width="400">
-        <img src="img/img3.webp" alt="conversatorio" width="400">
-        <img src="img/img4.webp" alt="lecturas" width="400">
-        <img src="img/img5.webp" alt="escribiendo" width="400">
-        <img src="img/img6.jpg" alt="cuentacuentos" width="400">
-        <img src="img/img7.jpg" alt="biblioteca" width="400">
-        <img src="img/img8.jpg" alt="conversando" width="400">
-        <img src="img/img9.jpg" alt="debate" width="400">
-    </div>
-        <br>
-        <a href="#logo">Inicio</a>    
-    <br>
-    <hr>
 </section>
 <section>
-    <h3>Agenda de Actividades 📅</h3>
-    <br>
-    <table id="agenda">
-        <tr>
-            <th>Día</th>
-            <th>Hora</th>
-            <th>Actividad</th>
-            <th>Lugar</th>
-        </tr>
-        <tr>
-            <td>Martes</td>
-            <td>9:00 AM - 10:30 AM</td>
-            <td>Taller de Cuentacuentos</td>
-            <td>Auditorio Principal</td>
-        </tr>
-        <tr>
-            <td>Miércoles</td>
-            <td>11:00 AM - 12:30 PM</td>
-            <td>Sesión de Lectura en Voz Alta</td>
-            <td>Sala de Lectura</td>
-        </tr>
-        <tr>
-            <td>Jueves</td>
-            <td>2:00 PM - 3:30 PM</td>
-            <td>Encuentro con Autores Locales</td>
-            <td>Biblioteca Central</td>
-        </tr>
-        <tr>
-            <td>Viernes</td>
-            <td>4:00 PM - 5:30 PM</td>
-            <td>Taller de Escritura Creativa</td>
-            <td>Aula 204</td>
-        </tr>
-        <tr>
-            <td>Sábado</td>
-            <td>6:00 PM - 7:30 PM</td>
-            <td>Clausura y Premiación</td>
-            <td>Auditorio Principal</td>
-    </table>
-    <br>
-    <a href="#logo">Inicio</a>    
-    <br>
-    <hr>
 </section>
 <section>
-    <h3>¡Regístrate Gratis Aquí! 📝</h3>
-    <p>¡No pierdas la oportunidad de ser parte de esta experiencia única! Inscríbete hoy mismo y prepárate para una semana llena de aprendizaje, inspiración y diversión literaria.</p>
-    <form action="https://www.example.com/submit" method="post">
-        <label for="name">Nombre Completo:</label><br>
-        <input type="text" id="name" name="name" required><br><br>
-        <label for="email">Correo Electrónico Institucional:</label><br>
-        <input type="email" id="email" name="email" required><br><br>
-        <label for="activities">Selecciona las charlas o talleres a los que deseas asistir:</label><br>
-        <select id="activities" name="activities" multiple required>
-            <option value="cuentacuentos">Taller de Cuentacuentos</option>
-            <option value="lectura">Sesión de Lectura en Voz Alta</option>
-            <option value="autores">Encuentro con Autores Locales</option>
-            <option value="escritura">Taller de Escritura Creativa</option>
-            <option value="clausura">Clausura y Premiación</option>
-        </select><br><br>
-        <input type="checkbox" id="terms" name="terms" required>
-        <label for="terms">Acepto la política de privacidad y el uso de datos para comunicaciones sobre el evento.</label><br><br>
-        <input type="submit" value="Finalizar Registro">
 </section>
-    </form>
-    <br>
-    <a href="#logo">Inicio</a>
-    <br>
-    <hr>
+<section>
+</section>
     </main>
         <footer>
-            <h4 class="foot">
         Contáctanos:
             </h4>
         123-456-7890
